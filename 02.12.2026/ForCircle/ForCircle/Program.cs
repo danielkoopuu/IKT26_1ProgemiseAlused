@@ -41,6 +41,10 @@ namespace ForCircle
                 }
                 Console.WriteLine();
             }
+            double P = Math.PI * radius * radius;
+            Console.WriteLine($"ringi ümbermõõt; 2 * PI "+ radius * radius);
+            double S = Math.PI * radius;
+
 
         }
     }
