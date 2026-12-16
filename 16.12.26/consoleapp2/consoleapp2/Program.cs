@@ -4,7 +4,14 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            Console.WriteLine("kirjutab faili läbi konsooli!");
+
+            string filepath = " C:\\Users\\opilane\\Desktop/writetofile.txt" +
+                "" +
+                "";
+            string input = Console.ReadLine();
+
+            File.WriteAllText(filepath, input);
         }
     }
 }
